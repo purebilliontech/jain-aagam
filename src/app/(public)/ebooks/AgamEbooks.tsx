@@ -113,8 +113,13 @@ const ebooks = [
     category: "UPANG",
   },
   {
-    image: "/static/ebooks/ebook-14.jpg",
-    pdf: "/ebooks/shree-jivajivabhigam-sutra.pdf",
+    image: "/static/ebooks/jivajivabhigam-part-1.jpg",
+    pdf: "/ebooks/shree-jivajivabhigam-sutra-part-1.pdf",
+    category: "UPANG",
+  },
+  {
+    image: "/static/ebooks/jivajivabhigam-part-2.jpg",
+    pdf: "/ebooks/shree-jivajivabhigam-sutra-part-2.pdf",
     category: "UPANG",
   },
   {
